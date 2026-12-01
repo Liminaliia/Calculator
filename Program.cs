@@ -26,7 +26,7 @@ namespace Calculator
                         Addition();
                         break;
                     case "2":
-                        Console.WriteLine("Функция ещё не реализована");
+                        Subtraction();
                         break;
                     case "3":
                         Console.WriteLine("Функция ещё не реализована");
@@ -62,6 +62,12 @@ namespace Calculator
                     return result;
                 Console.WriteLine("Ошибка: введите корректное число.");
             }
+        }
+        static void Subtraction()
+        {
+            double a = ReadNumber("Введите первое число: ");
+            double b = ReadNumber("Введите второе число: ");
+            Console.WriteLine($"Результат: {a} - {b} = {a - b}");
         }
     }
 }
