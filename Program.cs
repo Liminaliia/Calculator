@@ -23,7 +23,7 @@ namespace Calculator
                 switch (input)
                 {
                     case "1":
-                        Console.WriteLine("Функция ещё не реализована");
+                        Addition();
                         break;
                     case "2":
                         Console.WriteLine("Функция ещё не реализована");
@@ -42,6 +42,25 @@ namespace Calculator
                         Console.WriteLine("Неверный пункт меню. Попробуйте снова.");
                         break;
                 }
+            }
+        }
+
+        static void Addition()
+        {
+            double a = ReadNumber("Введите первое число: ");
+            double b = ReadNumber("Введите второе число: ");
+            Console.WriteLine($"Результат: {a} + {b} = {a + b}");
+        }
+
+        static double ReadNumber(string prompt)
+        {
+            while (true)
+            {
+                Console.Write(prompt);
+                string? input = Console.ReadLine();
+                if (double.TryParse(input, out double result))
+                    return result;
+                Console.WriteLine("Ошибка: введите корректное число.");
             }
         }
     }
