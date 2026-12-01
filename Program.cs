@@ -32,7 +32,7 @@ namespace Calculator
                         Multiplication();
                         break;
                     case "4":
-                        Console.WriteLine("Функция ещё не реализована");
+                        Division();
                         break;
                     case "0":
                         running = false;
@@ -74,6 +74,17 @@ namespace Calculator
             double a = ReadNumber("Введите первое число: ");
             double b = ReadNumber("Введите второе число: ");
             Console.WriteLine($"Результат: {a} * {b} = {a * b}");
+        }
+        static void Division()
+        {
+            double a = ReadNumber("Введите первое число: ");
+            double b = ReadNumber("Введите второе число: ");
+            if (b == 0)
+            {
+                Console.WriteLine("Ошибка: деление на ноль невозможно.");
+                return;
+            }
+            Console.WriteLine($"Результат: {a} / {b} = {a / b}");
         }
     }
 }
